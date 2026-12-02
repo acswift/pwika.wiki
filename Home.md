@@ -3,7 +3,7 @@ Svija has been renamed. Please read [this page](Svija-is-now-Pwika) before worki
 ---
 ### Tech Support
 
-The fastest way to get help is to [search](https://github.com/search?q=repo%3Aacswift%2Fenter%20keywords&type=wikis)
+The fastest way to get help is to [search](https://github.com/search?q=repo%3Aacswift%2F%20keywords&type=wikis)
 
 * * *
 
