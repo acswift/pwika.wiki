@@ -7,7 +7,7 @@ The fastest way to get help is to [search](https://github.com/search?q=repo%3Aac
 
 * * *
 
-This is the Pwika **documentation** site — the **main** Pwika website is at [svija.com](https://svija.love).
+This is the Pwika **documentation** site — the **main** Pwika website is at [pwika.com](https://pwika.com).
 
 If you came to this page because you have a **specific problem**, you might want to start with the [FAQ/Frequent Issues page](FAQ-%C2%B7-Frequent-Issues).
 
