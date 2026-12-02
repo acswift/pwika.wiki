@@ -1,7 +1,3 @@
-# Pwika Documentation
-
-* * *
-
 Svija has been renamed. Please read [this page](Svija-is-now-Pwika) before working on your existing website.
 
 ---
