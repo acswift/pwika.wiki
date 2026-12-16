@@ -33,7 +33,7 @@ You must do this for both the mobile and computer versions of Cloud Module.
 ---
 ### How Can I Be Sure?
 
-You can download this [test file](https://files.svija.love/SVG%20Format.zip) and follow these steps. In Illustrator:
+You can download this [test file](https://files.pwika.com/SVG%20Format.zip) and follow these steps. In Illustrator:
 
 1.  File › Export › Export As…
 2.  Choose "Format: SVG" then click "Export"
