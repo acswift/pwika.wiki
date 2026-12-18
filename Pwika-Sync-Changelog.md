@@ -1,3 +1,5 @@
+*Newer versions are in the [Pwika Sync releases](https://github.com/acswift/pwika-sync/releases) on GitHub.*
+
 ---
 #### Wish list & planned modifications
 

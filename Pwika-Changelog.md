@@ -1,3 +1,5 @@
+*Newer versions are in the [Pwika panel releases](https://github.com/acswift/pwika-panel/releases) on GitHub.*
+
 ---
 #### Wish list & planned modifications
 

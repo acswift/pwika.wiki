@@ -1,3 +1,5 @@
+*Newer versions are in the [Pwika Cloud releases](https://github.com/acswift/pwika-cloud/releases) on GitHub.*
+
 ---
 ### 2025.12.01 · 2.3.5
 

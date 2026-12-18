@@ -1,3 +1,5 @@
+*Pwika Vibe is now called Pwika Animation, and this changelog ends here.*
+
 ---
 #### Wish list & planned modifications
 
